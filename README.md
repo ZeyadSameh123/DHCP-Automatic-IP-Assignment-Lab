@@ -4,8 +4,7 @@
 This project demonstrates how to configure a DHCP server to automatically assign IP addresses to multiple client devices. It focuses on dynamic IP allocation network management 
 
 ## Tools Used
-- DHCP Server (Router Or Linux Server)
-- Client Devices (Windows/Linux machines)
+- DHCP Server (Router)
 - CLI Commands (dhclient, ipconfig /renew)
 
 ## What I Did 
